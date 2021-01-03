@@ -1,5 +1,3 @@
-Welcome to the py_media-copy wiki!
+# [Please see the project's ReadTheDocs](https://py-media-copy.readthedocs.io).
 
-This site will probably never be populated beyond this entry, as I plan to use [Read the Docs](https://readthedocs.org/).
-
-This will provide the link to that site and probably a small FAQ.
+## If RTD is offline for some reason, see [this project's `docs` folder](https://github.com/flolilo/py_media-copy/tree/master/docs).
